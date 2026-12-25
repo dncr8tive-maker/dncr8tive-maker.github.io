@@ -1,8 +1,8 @@
-# Tiny Whys privacy policy
+# Wisdumpling privacy policy
 
-Last updated: December 24, 2026
+Last updated: December 25, 2026
 
-The Tiny Whys app uses YouTube API Services to upload videos to the Tiny Whys channel, set their thumbnails and schedule them. Only the channel's owner uses it.
+The Wisdumpling app uses YouTube API Services to upload videos to the Wisdumpling channel, set their thumbnails and schedule them. Only the channel's owner uses it.
 
 - **What it accesses:** the owner's own YouTube channel, to upload videos and read basic channel and video details.
 - **What it stores:** the owner's sign-in token, kept as an encrypted GitHub secret, and a record of the channel's own uploaded videos.
